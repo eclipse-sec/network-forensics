@@ -173,9 +173,17 @@ Before opening a pull request, check:
 
 ## License
 
-Code and documentation are released under the MIT License — see [`LICENSE`](LICENSE).
-This is a default choice for the repository; confirm it against the team's actual
-preferences before the first public release if the terms matter to you.
+Documentation in this repository is released under the
+[Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)
+License (CC-BY-4.0) — see [`LICENSE`](LICENSE).
+
+Attribution: "Eclipse-Sec Network Forensics," CC-BY-4.0. You may share and adapt the
+material with attribution and a link to the license; no endorsement is implied. The
+license covers this repository's documentation; it does not extend to third-party
+material or external tool documentation that is only linked.
+
+The repository currently contains documentation only. If source code is added later, it
+will be licensed separately and stated here.
 
 ## Disclaimer
 

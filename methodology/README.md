@@ -11,6 +11,15 @@ intended to be stable: methods change deliberately, not per investigation.
 | [`evidence-handling.md`](evidence-handling.md) | Acquisition, hashing, storage, chain of custody, sanitization |
 | [`network-analysis-methodology.md`](network-analysis-methodology.md) | How packet, flow, and alert data are turned into findings |
 | [`reporting-standards.md`](reporting-standards.md) | Structure, language, and labeling rules for reports |
+| [`Eclipse_Sec_Network_Forensics_Playbook_v2.pdf`](Eclipse_Sec_Network_Forensics_Playbook_v2.pdf) | Operational v2.0 PCAP playbook (team standard, PDF companion) |
+
+## Operational companion
+
+The team's operational PCAP playbook is published as a PDF:
+[`Eclipse_Sec_Network_Forensics_Playbook_v2.pdf`](Eclipse_Sec_Network_Forensics_Playbook_v2.pdf)
+(v2.0, 23 December 2026). It is the controlled working standard; these Markdown pages
+summarize the same method. Where they differ, the playbook governs operational
+procedure, and a difference should be noted in any investigation that relies on it.
 
 ## Guiding principles
 
