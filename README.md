@@ -91,7 +91,8 @@ network-forensics/
 │   ├── investigation-workflow.md
 │   ├── evidence-handling.md
 │   ├── network-analysis-methodology.md
-│   └── reporting-standards.md
+│   ├── reporting-standards.md
+│   └── Eclipse_Sec_Network_Forensics_Playbook_v2.pdf
 ├── investigations/
 │   ├── README.md
 │   └── NF-001/                  # example folder, no findings recorded
