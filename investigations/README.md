@@ -8,7 +8,7 @@ inventory, per-tool analysis notes, and any sanitized screenshots.
 
 | ID | Investigation | Status | Primary focus |
 |---|---|---|---|
-| NF-001 | Example folder only — no investigation performed | Not an investigation | To be determined |
+| NF-001 | NetSupport RAT case — source material received, analysis pending | In progress | NetSupport RAT traffic attribution |
 
 ## Adding an investigation
 

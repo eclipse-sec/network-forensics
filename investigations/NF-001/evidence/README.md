@@ -1,13 +1,14 @@
 # Evidence log — NF-001
 
-> **Example only.** No artifacts were supplied for this folder. This log shows the
-> required fields and is intentionally empty.
+> **Case evidence — NF-001.** The supplied archive is recorded below. It is encrypted;
+> the password is intentionally not stored in this repository. The archive has not
+> been opened here, so its contents remain unverified.
 
 ## Intake record
 
 | # | Original filename | Type | Size (bytes) | SHA-256 | Acquisition source | Acquired (UTC) | Supplied by | Handling notes |
 |---|---|---|---|---|---|---|---|---|
-| — | — | — | — | — | — | — | — | No artifacts recorded |
+| 1 | `2026-11-10-traffic-analysis-exercise.pcap.zip` | ZIP archive (encrypted) containing one PCAP | 29164065 | `315c1d40f49578d48063c73dcec5746604d5d7b5c9082661e4bd0df5db5fbfa5` | Not recorded | Not recorded | Not recorded | Encrypted; password withheld; do not modify; work only from a verified copy |
 
 ## Integrity checks
 

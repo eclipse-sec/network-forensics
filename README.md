@@ -7,9 +7,9 @@ the evidence inventory, the analysis, the timeline, and the indicators a second
 analyst needs to reproduce the work. Findings are written down only where they are
 supported by artifacts in hand; where something is unknown, the document says so.
 
-**Repository status:** initial structure and templates only. No investigation is
-complete. `investigations/NF-001` is an example folder that shows the expected
-format and contains no findings.
+**Repository status:** structure and templates are in place. `NF-001` is an
+in-progress case (NetSupport RAT exercise): source material is present, but no
+analysis or findings are recorded yet.
 
 ## Mission
 
@@ -42,7 +42,7 @@ Concretely:
 
 | ID | Investigation | Status | Primary focus |
 |---|---|---|---|
-| NF-001 | Pending investigation (example folder only — no findings recorded) | Pending | To be determined |
+| NF-001 | NetSupport RAT case (source material received; no findings recorded) | In progress | NetSupport RAT traffic attribution |
 
 New rows are added when real investigation information is available. An entry never
 appears here on the basis of a hypothesis or an unfinished review.
@@ -95,13 +95,16 @@ network-forensics/
 │   └── Eclipse_Sec_Network_Forensics_Playbook_v2.pdf
 ├── investigations/
 │   ├── README.md
-│   └── NF-001/                  # example folder, no findings recorded
+│   └── NF-001/                  # NetSupport RAT case; findings pending
 │       ├── README.md
 │       ├── executive-summary.md
 │       ├── investigation-report.md
 │       ├── timeline.md
 │       ├── indicators-of-compromise.md
 │       ├── evidence/
+│       │   ├── README.md
+│       │   └── 2026-11-10-traffic-analysis-exercise.pcap.zip
+│       ├── playbooks/
 │       │   └── README.md
 │       ├── analysis/
 │       │   ├── wireshark.md

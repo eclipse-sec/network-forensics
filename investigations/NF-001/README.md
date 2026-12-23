@@ -1,9 +1,9 @@
-# NF-001 — Example investigation folder
+# NF-001 — NetSupport RAT case (source material received, findings pending)
 
-> **This is a format example, not an investigation.** No PCAP or artifact was
-> supplied, no analysis was performed, and no findings exist. Every field below is a
-> placeholder or a demonstration of where content belongs. Nothing here should be
-> read as a conclusion about any network, host, or event.
+> **Status: case in progress, not a completed investigation.** The encrypted evidence
+> archive and the team's case playbooks are present. No analysis results, findings,
+> timeline, or indicators have been recorded yet. Fields that describe findings remain
+> placeholders.
 
 ## Purpose
 
@@ -27,8 +27,10 @@ with evidence-derived content and removes this notice.
 
 ## Status
 
-**Pending / example only.** No evidence inventory, analysis, timeline, or indicators
-have been produced.
+**In progress.** Source material is present: an encrypted PCAP archive (password not
+held in this repository) and four case playbooks. No evidence has been opened, no
+analysis performed, and no findings produced. The example-folder placeholders remain
+in place until the analysis is written up.
 
 ## What a completed folder would contain
 
@@ -50,6 +52,6 @@ and the templates in [`../../templates/`](../../templates/). Assign the next ava
 
 ## Change control
 
-This folder is a template-like example. It may be updated to improve the format, but
-it must never be presented as a completed investigation or used to fill the root index
-with a real entry.
+Source material may be added and the record updated as the case progresses. This
+folder must not be presented as a completed investigation until findings, timeline,
+and indicators have been written and reviewed. Do not reuse NF-001 for another case.
