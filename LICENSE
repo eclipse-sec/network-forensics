@@ -30,18 +30,18 @@ exhaustive, and do not form part of our licenses.
      Licensors should also secure all rights necessary before
      applying our licenses so that the public can reuse the
      material as expected. Licensors should clearly mark any
-     material not subject to the license. This includes other
-     CC-licensed material, or material used under an exception or
+     material not subject to the license. This includes other CC-
+     licensed material, or material used under an exception or
      limitation to copyright. More considerations for licensors:
-    wiki.creativecommons.org/Considerations_for_licensors
+     wiki.creativecommons.org/Considerations_for_licensors
 
      Considerations for the public: By using one of our public
      licenses, a licensor grants the public permission to use the
      licensed material under specified terms and conditions. If
-     the licensor's permission is not necessary for any reason--
-     for example, because of any applicable exception or limitation
-     to copyright--then that use is not regulated by the license.
-     Our licenses grant only permissions under copyright and certain
+     the licensor's permission is not necessary for any reason--for
+     example, because of any applicable exception or limitation to
+     copyright--then that use is not regulated by the license. Our
+     licenses grant only permissions under copyright and certain
      other rights that a licensor has authority to grant. Use of
      the licensed material may still be restricted for other
      reasons, including because others have copyright or other
@@ -50,7 +50,7 @@ exhaustive, and do not form part of our licenses.
      Although not required by our licenses, you are encouraged to
      respect those requests where reasonable. More considerations
      for the public:
-    wiki.creativecommons.org/Considerations_for_licensees
+     wiki.creativecommons.org/Considerations_for_licensees
 
 =======================================================================
 
@@ -90,8 +90,8 @@ Section 1 -- Definitions.
      specified in Section 2(b)(1)-(2) are not Copyright and Similar
      Rights.
 
-  d. Effective Technological Measures means those measures that, in
-     the absence of proper authority, may not be circumvented under laws
+  d. Effective Technological Measures means those measures that, in the
+     absence of proper authority, may not be circumvented under laws
      fulfilling obligations under Article 11 of the WIPO Copyright
      Treaty adopted on December 20, 1996, and/or similar international
      agreements.
@@ -127,7 +127,7 @@ Section 1 -- Definitions.
      equivalent rights anywhere in the world.
 
   k. You means the individual or entity exercising the Licensed Rights
-     under this Public License. **Your** has a corresponding meaning.
+     under this Public License. Your has a corresponding meaning.
 
 
 Section 2 -- Scope.
@@ -206,6 +206,7 @@ Section 2 -- Scope.
           licensing scheme. In all other cases the Licensor expressly
           reserves any right to collect such royalties.
 
+
 Section 3 -- License Conditions.
 
 Your exercise of the Licensed Rights is expressly made subject to the
@@ -222,13 +223,15 @@ following conditions.
                  i. identification of the creator(s) of the Licensed
                     Material and any others designated to receive
                     attribution, in any reasonable manner requested by
-                    the Licensor (including by pseudonym if designated);
+                    the Licensor (including by pseudonym if
+                    designated);
 
                 ii. a copyright notice;
 
                iii. a notice that refers to this Public License;
 
-                iv. a notice that refers to the disclaimer of warranties;
+                iv. a notice that refers to the disclaimer of
+                    warranties;
 
                  v. a URI or hyperlink to the Licensed Material to the
                     extent reasonably practicable;
@@ -254,6 +257,7 @@ following conditions.
        4. If You Share Adapted Material You produce, the Adapter's
           License You apply must not prevent recipients of the Adapted
           Material from complying with this Public License.
+
 
 Section 4 -- Sui Generis Database Rights.
 
@@ -313,8 +317,8 @@ Section 6 -- Term and Termination.
      this Public License, then Your rights under this Public License
      terminate automatically.
 
-  b. Where Your right to use the Licensed Material has terminated
-     under Section 6(a), it reinstates:
+  b. Where Your right to use the Licensed Material has terminated under
+     Section 6(a), it reinstates:
 
        1. automatically as of the date the violation is cured, provided
           it is cured within 30 days of Your discovery of the
@@ -371,21 +375,21 @@ Section 8 -- Interpretation.
 
 =======================================================================
 
-Creative Commons is not a party to its public
-licenses. Notwithstanding, Creative Commons may elect to apply one of
-its public licenses to material it publishes and in those instances
-will be considered the "Licensor." The text of the Creative Commons
-public licenses is dedicated to the public domain under the CC0
-Public Domain Dedication. Except for the limited purpose of indicating
-that material is shared under a Creative Commons public license or as
-otherwise permitted by the Creative Commons policies published at
+Creative Commons is not a party to its public licenses.
+Notwithstanding, Creative Commons may elect to apply one of its public
+licenses to material it publishes and in those instances will be
+considered the “Licensor.” The text of the Creative Commons public
+licenses is dedicated to the public domain under the CC0 Public Domain
+Dedication. Except for the limited purpose of indicating that material
+is shared under a Creative Commons public license or as otherwise
+permitted by the Creative Commons policies published at
 creativecommons.org/policies, Creative Commons does not authorize the
 use of the trademark "Creative Commons" or any other trademark or logo
 of Creative Commons without its prior written consent including,
 without limitation, in connection with any unauthorized modifications
 to any of its public licenses or any other arrangements,
 understandings, or agreements concerning use of licensed material. For
-the avoidance of doubt, this paragraph does not form part of the
-public licenses.
+the avoidance of doubt, this paragraph does not form part of the public
+licenses.
 
 Creative Commons may be contacted at creativecommons.org.
