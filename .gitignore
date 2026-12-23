@@ -1,0 +1,46 @@
+# Editor / OS clutter
+.DS_Store
+.Thumbs.db
+desktop.ini
+*~
+
+# Editor and IDE temporaries
+*.swp
+*.swo
+*.idea/
+.vscode/
+*.sublime-*
+
+# Python (if analysis helpers are added)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Raw forensic artifacts: not committed by default.
+# Publish sanitized or derived artifacts instead; if a specific sanitized file must
+# be tracked, force-add it explicitly and document why in the investigation folder.
+*.pcap
+*.pcapng
+*.cap
+*.pcapng.gz
+*.pcap.gz
+*.etl
+*.nsd
+*.pcapng.gz
+*.tpcap
+*.arff
+
+# Logs that may contain hostnames, usernames, or payloads
+*.log
+!**/README.md
+
+# Office / archive temp files
+~$*
+*.tmp
+
+# OS and tool caches
+.coverage
+.pytest_cache/
+node_modules/
